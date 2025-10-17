@@ -1,4 +1,4 @@
-package com.studentregistration;
+``package com.studentregistration;
 
 import com.studentregistration.config.DatabaseConfig;
 import com.studentregistration.model.Student;
@@ -11,7 +11,7 @@ import javax.swing.*;
 import javax.swing.border.EmptyBorder;
 import java.awt.*;
 import java.util.List;
-
+`
 public class StudentRegistrationApp extends JFrame {
     
     private StudentService studentService;
